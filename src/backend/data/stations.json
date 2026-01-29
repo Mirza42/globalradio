@@ -1,0 +1,514 @@
+[
+    {
+        "city": "New York",
+        "lat": 40.7128,
+        "lon": -74.0060,
+        "stations": [
+            {
+                "id": "ny1",
+                "name": "WNYC-FM 93.9",
+                "url": "https://fm939.wnyc.org/wnycfm.aac",
+                "tags": [
+                    "public",
+                    "news",
+                    "talk"
+                ],
+                "country": "USA"
+            },
+            {
+                "id": "ny2",
+                "name": "Bloomberg 1130",
+                "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRAMAAC.aac",
+                "tags": [
+                    "business",
+                    "news"
+                ],
+                "country": "USA"
+            },
+            {
+                "id": "ny3",
+                "name": "Hot 97",
+                "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WQHTFMAAC.aac",
+                "tags": [
+                    "hip-hop",
+                    "urban"
+                ],
+                "country": "USA"
+            },
+            {
+                "id": "ny4",
+                "name": "Jazz FM 88.3",
+                "url": "https://jazz88.streamguys1.com/stream",
+                "tags": [
+                    "jazz",
+                    "smooth"
+                ],
+                "country": "USA"
+            }
+        ]
+    },
+    {
+        "city": "Moscow",
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "stations": [
+            {
+                "id": "mo1",
+                "name": "Radio Record",
+                "url": "https://radiorecord.hostingradio.ru/rr_main96.aacp",
+                "tags": [
+                    "dance",
+                    "electronic"
+                ],
+                "country": "Russia"
+            },
+            {
+                "id": "mo2",
+                "name": "Retro FM",
+                "url": "https://retro128.hostingradio.ru:8043/retro128.mp3",
+                "tags": [
+                    "retro",
+                    "80s",
+                    "90s"
+                ],
+                "country": "Russia"
+            },
+            {
+                "id": "mo3",
+                "name": "AvtoRadio",
+                "url": "https://ar.hostingradio.ru:8032/ar128.mp3",
+                "tags": [
+                    "pop",
+                    "rock"
+                ],
+                "country": "Russia"
+            }
+        ]
+    },
+    {
+        "city": "London",
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "stations": [
+            {
+                "id": "lo1",
+                "name": "Heart London",
+                "url": "https://media-ssl.musicradio.com/HeartLondon",
+                "tags": [
+                    "pop",
+                    "top40"
+                ],
+                "country": "UK"
+            },
+            {
+                "id": "lo2",
+                "name": "LBC London",
+                "url": "https://media-ssl.musicradio.com/LBC973",
+                "tags": [
+                    "news",
+                    "talk"
+                ],
+                "country": "UK"
+            },
+            {
+                "id": "lo3",
+                "name": "Capital FM",
+                "url": "https://media-ssl.musicradio.com/CapitalUK",
+                "tags": [
+                    "pop",
+                    "hits"
+                ],
+                "country": "UK"
+            }
+        ]
+    },
+    {
+        "city": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "stations": [
+            {
+                "id": "pa1",
+                "name": "FIP",
+                "url": "https://stream.radiofrance.fr/fip/fip_hifi.m3u8",
+                "tags": [
+                    "eclectic",
+                    "jazz",
+                    "world"
+                ],
+                "country": "France"
+            },
+            {
+                "id": "pa2",
+                "name": "France Inter",
+                "url": "https://icecast.radiofrance.fr/franceinter-midfi.mp3",
+                "tags": [
+                    "news",
+                    "culture"
+                ],
+                "country": "France"
+            },
+            {
+                "id": "pa3",
+                "name": "NRJ",
+                "url": "https://scdn.nrjaudio.fm/adw/1/128/96601/nrj.mp3",
+                "tags": [
+                    "pop",
+                    "hits"
+                ],
+                "country": "France"
+            }
+        ]
+    },
+    {
+        "city": "Tokyo",
+        "lat": 35.6762,
+        "lon": 139.6503,
+        "stations": [
+            {
+                "id": "tk1",
+                "name": "J-Pop Powerplay",
+                "url": "https://kathy.torontocast.com:3060/;",
+                "tags": [
+                    "j-pop",
+                    "anime"
+                ],
+                "country": "Japan"
+            },
+            {
+                "id": "tk2",
+                "name": "Shonan Beach FM",
+                "url": "https://beachfm.out.airtime.pro/beachfm_b",
+                "tags": [
+                    "jazz",
+                    "lounge"
+                ],
+                "country": "Japan"
+            }
+        ]
+    },
+    {
+        "city": "Berlin",
+        "lat": 52.5200,
+        "lon": 13.4050,
+        "stations": [
+            {
+                "id": "be1",
+                "name": "Fritz",
+                "url": "https://rbb-fritz-live.cast.addradio.de/rbb/fritz/live/mp3/128/stream.mp3",
+                "tags": [
+                    "alternative",
+                    "youth"
+                ],
+                "country": "Germany"
+            },
+            {
+                "id": "be2",
+                "name": "Radio Eins",
+                "url": "https://rbb-radioeins-live.cast.addradio.de/rbb/radioeins/live/mp3/128/stream.mp3",
+                "tags": [
+                    "eclectic",
+                    "culture"
+                ],
+                "country": "Germany"
+            }
+        ]
+    },
+    {
+        "city": "Sydney",
+        "lat": -33.8688,
+        "lon": 151.2093,
+        "stations": [
+            {
+                "id": "sy1",
+                "name": "WSFM 101.7",
+                "url": "https://arn-wsfm-aac.streamguys1.com/arn-wsfm-aac",
+                "tags": [
+                    "classic rock",
+                    "hits"
+                ],
+                "country": "Australia"
+            },
+            {
+                "id": "sy2",
+                "name": "KIIS 1065",
+                "url": "https://ic30.streamer-content.com.au/13813",
+                "tags": [
+                    "pop",
+                    "top40"
+                ],
+                "country": "Australia"
+            }
+        ]
+    },
+    {
+        "city": "Dhaka",
+        "lat": 23.8103,
+        "lon": 90.4125,
+        "stations": [
+            {
+                "id": "dh1",
+                "name": "Radio Today 89.6",
+                "url": "https://stream.zeno.fm/r2k8s9031rquv",
+                "tags": [
+                    "news",
+                    "top40"
+                ],
+                "country": "Bangladesh"
+            },
+            {
+                "id": "dh2",
+                "name": "Radio Bhumi 92.8",
+                "url": "https://node-16.zeno.fm/4m6b01031rquv?rj-ttl=5",
+                "tags": [
+                    "hits",
+                    "local"
+                ],
+                "country": "Bangladesh"
+            }
+        ]
+    },
+    {
+        "city": "Caracas",
+        "lat": 10.4806,
+        "lon": -66.9036,
+        "stations": [
+            {
+                "id": "ca1",
+                "name": "Onda 107.9",
+                "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONDA.aac",
+                "tags": [
+                    "adult contemporary",
+                    "pop"
+                ],
+                "country": "Venezuela"
+            },
+            {
+                "id": "ca2",
+                "name": "La Mega 107.3",
+                "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA.aac",
+                "tags": [
+                    "rock",
+                    "pop"
+                ],
+                "country": "Venezuela"
+            }
+        ]
+    },
+    {
+        "city": "Sao Paulo",
+        "lat": -23.5505,
+        "lon": -46.6333,
+        "stations": [
+            {
+                "id": "sp1",
+                "name": "Radio Gazeta",
+                "url": "https://18323.live.streamtheworld.com/GAZETA_FMAAC.aac",
+                "tags": [
+                    "pop",
+                    "classic"
+                ],
+                "country": "Brazil"
+            },
+            {
+                "id": "sp2",
+                "name": "Alpha FM",
+                "url": "https://18303.live.streamtheworld.com/ALPHAFM_SC",
+                "tags": [
+                    "adult contemporary"
+                ],
+                "country": "Brazil"
+            }
+        ]
+    },
+    {
+        "city": "Lagos",
+        "lat": 6.5244,
+        "lon": 3.3792,
+        "stations": [
+            {
+                "id": "la1",
+                "name": "Nigeria Info 99.3",
+                "url": "https://s36.myradiostream.com/13818/listen.mp3",
+                "tags": [
+                    "news",
+                    "talk"
+                ],
+                "country": "Nigeria"
+            },
+            {
+                "id": "la2",
+                "name": "Radio Lagos",
+                "url": "https://servoserver.com.ng/ekofmradiolagos/stream/2/live.mp3",
+                "tags": [
+                    "native",
+                    "culture"
+                ],
+                "country": "Nigeria"
+            }
+        ]
+    },
+    {
+        "city": "Cairo",
+        "lat": 30.0444,
+        "lon": 31.2357,
+        "stations": [
+            {
+                "id": "ci1",
+                "name": "Nile FM 104.2",
+                "url": "https://nilefm.com/stream/live",
+                "tags": [
+                    "pop",
+                    "hits"
+                ],
+                "country": "Egypt"
+            },
+            {
+                "id": "ci2",
+                "name": "Nogoum FM 100.6",
+                "url": "https://nogoumfm.net/stream",
+                "tags": [
+                    "arabic",
+                    "hits"
+                ],
+                "country": "Egypt"
+            }
+        ]
+    },
+    {
+        "city": "Mumbai",
+        "lat": 19.0760,
+        "lon": 72.8777,
+        "stations": [
+            {
+                "id": "mu1",
+                "name": "Radio Mirchi 98.3",
+                "url": "https://shreekrishna.radioca.st/stream",
+                "tags": [
+                    "bollywood",
+                    "hits"
+                ],
+                "country": "India"
+            },
+            {
+                "id": "mu2",
+                "name": "Red FM 93.5",
+                "url": "https://stream.zeno.fm/v3p942k4n38uv",
+                "tags": [
+                    "hits",
+                    "pop"
+                ],
+                "country": "India"
+            }
+        ]
+    },
+    {
+        "city": "Mexico City",
+        "lat": 19.4326,
+        "lon": -99.1332,
+        "stations": [
+            {
+                "id": "mx1",
+                "name": "Mix 106.5",
+                "url": "https://25263.live.streamtheworld.com/XHDFM_SC",
+                "tags": [
+                    "80s",
+                    "90s",
+                    "english"
+                ],
+                "country": "Mexico"
+            },
+            {
+                "id": "mx2",
+                "name": "Amor 95.3",
+                "url": "https://25203.live.streamtheworld.com/XHSH_SC",
+                "tags": [
+                    "romantic",
+                    "pop"
+                ],
+                "country": "Mexico"
+            }
+        ]
+    },
+    {
+        "city": "Istanbul",
+        "lat": 41.0082,
+        "lon": 28.9784,
+        "stations": [
+            {
+                "id": "is1",
+                "name": "Power Turk",
+                "url": "https://listen.powerapp.com.tr/powerturk/128/icecast.audio",
+                "tags": [
+                    "turkish",
+                    "pop"
+                ],
+                "country": "Turkey"
+            },
+            {
+                "id": "is2",
+                "name": "Joy FM",
+                "url": "https://listen.powerapp.com.tr/joyfm/128/icecast.audio",
+                "tags": [
+                    "foreign",
+                    "love songs"
+                ],
+                "country": "Turkey"
+            }
+        ]
+    },
+    {
+        "city": "Seoul",
+        "lat": 37.5665,
+        "lon": 126.9780,
+        "stations": [
+            {
+                "id": "se1",
+                "name": "Big B Radio",
+                "url": "https://antares.dribb.com/proxy/bigbradi?mp=/stream",
+                "tags": [
+                    "k-pop",
+                    "hits"
+                ],
+                "country": "South Korea"
+            },
+            {
+                "id": "se2",
+                "name": "K-Pop Radio",
+                "url": "https://ca10.rcast.net/stream/60738",
+                "tags": [
+                    "local",
+                    "community"
+                ],
+                "country": "South Korea"
+            }
+        ]
+    },
+    {
+        "city": "Toronto",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "stations": [
+            {
+                "id": "to1",
+                "name": "Indie88",
+                "url": "https://indie88.stream.indie88.com/indie88",
+                "tags": [
+                    "indie",
+                    "rock"
+                ],
+                "country": "Canada"
+            },
+            {
+                "id": "to2",
+                "name": "CBC Radio One",
+                "url": "https://cbcradiolive.akamaized.net/hls/live/2041046/ES_R1TOR/master.m3u8",
+                "tags": [
+                    "news",
+                    "public"
+                ],
+                "country": "Canada"
+            }
+        ]
+    }
+]

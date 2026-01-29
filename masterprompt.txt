@@ -1,0 +1,60 @@
+# --- CONFIGURATION ---
+$projectName = "GlobalRadioGlobe"
+$language = "JavaScript/Three.js"
+$appGoal = "3D globe with clickable cities to play global FM feeds via Radio Browser API."
+$geminiCmd = "gemini" # The command for your Gemini CLI
+
+# --- 1. INITIALIZE INFRASTRUCTURE ---
+Write-Host "Initializing DSSO State & Bridge..." -ForegroundColor Cyan
+$dirs = @(".dsso/state", ".dsso/logs", "src", "tests", "docs/drafts")
+foreach ($dir in $dirs) { if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Force -Path "$dir" } }
+
+# Create Initial State if missing
+if (-not (Test-Path ".dsso/state/REQUIREMENTS.md")) {
+    @"
+# MASTER REQUIREMENTS: $projectName
+- [ ] 01: 3D Globe Implementation
+- [ ] 02: Coordinate-to-City Mapping
+- [ ] 03: Radio API Integration
+- [ ] 04: Audio Controller
+"@ | Out-File ".dsso/state/REQUIREMENTS.md"
+}
+
+# --- 2. THE DSSO LOOP ---
+$currentPhase = 1
+$running = $true
+
+while ($running) {
+    switch ($currentPhase) {
+        1 { $role = "Product Owner"; $instruction = "Define User Stories and Acceptance Criteria based on the Master Requirements." }
+        2 { $role = "UX/UI Designer"; $instruction = "Design the data contracts and component hierarchy for the UI." }
+        3 { $role = "Back-End Developer"; $instruction = "Implement logic via XP Mandate. Write Unit Tests first. Provide code as Artifacts." }
+        4 { $role = "Front-End Developer"; $instruction = "Build UI components using the Back-End API. Provide code as Artifacts." }
+        5 { $role = "QE Tester"; $instruction = "Audit the code for 'Magic Logic' and edge cases. Verify all unit tests pass." }
+        6 { $role = "Architect"; $instruction = "Sync the state, update versioning, and prepare for the next cycle." }
+    }
+
+    Write-Host "`n[PHASE $currentPhase]: Executing as $role..." -ForegroundColor Yellow
+
+    # Context Assembly
+    $reqs = Get-Content ".dsso/state/REQUIREMENTS.md" -Raw
+    $prevLog = if (Test-Path ".dsso/logs/phase_$(($currentPhase-1)).log") { Get-Content ".dsso/logs/phase_$(($currentPhase-1)).log" -Raw } else { "No previous log." }
+
+    $fullPrompt = @"
+SYSTEM: DSSO Software Framework. 
+ROLE: $role.
+GOAL: $appGoal.
+TECH: $language.
+INSTRUCTION: $instruction
+
+CURRENT STATE (REQUIREMENTS.md):
+$reqs
+
+PREVIOUS PHASE LOG:
+$prevLog
+
+OUTPUT FORMAT RULE: 
+If you are providing code or documentation, you MUST use the following format:
+### Artifact: path/to/filename.ext
+```language
+[code content here]

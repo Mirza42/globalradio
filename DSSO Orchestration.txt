@@ -1,0 +1,56 @@
+DSSO Framework: Master Session Blueprint1. Core Concept & MethodologyThe Framework: Deterministic State-Space Orchestration (DSSO).The Execution: A stateless loop where the LLM is treated as a compiler, not a creative narrator.Context Isolation: Memory is stored in a local .dsso/ directory, not the LLM's temporary context window. Each step is a fresh execution to prevent "context rot" or "hallucinated refactoring."The Goal: To "PowerVibe" software into existence by cycling through specialized roles with rigid, high-fidelity constraints.2. The Directory Infrastructure (The Source of Truth)The project must be initialized with the following structure to ensure the "State" survives between agent transitions:.dsso/state/: Contains REQUIREMENTS.md (checklists) and TECH_STACK.context (locked languages/patterns)..dsso/logs/: Stores the full output of every persona for the next agent to read.src/ & tests/: The execution layer where code and the XP Mandate (Test-Driven Development) reside.3. The 6-Persona Sequential LoopThe Master Prompt must orchestrate these roles in a strict "Round-Robin" fashion:Product Owner: Syncs with REQUIREMENTS.md, defines the current User Story and Acceptance Criteria.UX/UI Designer: Designs the data contract, component hierarchy, and interface blueprints.Back-End Dev (XP Mandate): Writes a unit test first, then the minimal code to pass (limit: 20 lines per function).Front-End Dev: Implements UI based on the Designer’s blueprint and the Back-End’s API.QE Tester (Adversarial): Performs a "Logic Audit" to break the code; verifies unit test coverage and signs off.Architect: Increments versioning, merges documentation drafts, and resets the loop for the next requirement.4. Technical Constraints (The "Systems-Entropy" for Code)Statelessness: Every persona begins by reading the logs/state of the previous persona.Logistical Fallout: Every code change must update the .dsso/state/ files.XP Mandate: Strict enforcement of "Tests before Logic."5. The "PowerVibe" PowerShell TriggerTo run this, the user requires a script that:Sets the Project Name, Language, and App Goal.Automatically generates the .dsso/ folder structure.Calls the Gemini CLI sequentially, feeding the output of Phase $N$ into the system prompt of Phase $N+1$.The "New Project" Master Prompt TemplateWhen you are ready to start a new app, you would provide the following to an LLM to generate your PowerShell script:"I need a DSSO PowerShell Master Prompt for [PROJECT_NAME] using [LANGUAGE/STACK]. The app should [APP_GOAL]. Implement the 6-persona sequential loop with the XP Mandate for developers. Ensure the script initializes the .dsso/ structure and handles the hand-off between the Product Owner, Designer, BE/FE Devs, QE, and Architect. Every exit must output 'COMPLETED: PHASE X' to trigger the next agent."
+
+The Anatomy of DSSO (Deterministic State-Space Orchestration)
+The Concept: DSSO is a paradigm shift from "Chatting with AI" to "Orchestrating a Compiler." In standard LLM interactions, the model’s "memory" is a sliding window that eventually loses focus, leading to "context rot"—where the AI forgets variable names, contradicts earlier logic, or hallucinates features.
+
+DSSO solves this by treating the LLM as a series of stateless, specialized workers. The "State" (the project's brain) is moved out of the AI and into physical files (.json, .md). Each persona is a fresh process that begins by reading the current state, performing a specific transformation, and writing the result back to disk before "dying." This ensures that the code remains architecturally sound, regardless of how large the project grows.
+
+Detailed Persona Definitions (The Prompt DNA)
+To ensure high-fidelity output, each persona is defined by a "Mandate" that overrides standard AI behavior:
+
+1. The Product Owner (The Pulse)
+Mandate: Logical Deconstruction.
+
+Behavior: It refuses to discuss implementation or code. Its sole purpose is to translate the user’s "vibe" into actionable, granular User Stories. It acts as the gatekeeper of scope, ensuring that the developers only build what is currently required.
+
+2. The UX/UI Designer (The Blueprint)
+Mandate: Structural Integrity.
+
+Behavior: It defines the Contract. It determines how data flows between the user and the system. It outputs component hierarchies and API response shapes. It acts as the "Bridge" between the abstract requirement and the physical code.
+
+3. The Back-End Developer (The XP Mandate)
+Mandate: Extreme Programming (XP) & TDD.
+
+Behavior: It is strictly forbidden from writing logic without a preceding unit test. It operates on a Red-Green-Refactor loop. If a function cannot be tested in isolation, the architecture is rejected. It focuses on the "Invisibles"—security, data integrity, and performance.
+
+4. The Front-End Developer (The Interface)
+Mandate: Visual Fidelity & State Consistency.
+
+Behavior: It consumes the Designer's blueprint and the Back-End's API. It focuses on the "User Experience"—ensuring that the UI is reactive, handles errors gracefully, and remains modular. It must not touch the core business logic handled by the Back-End.
+
+5. The QE Tester (The Adversarial Agent)
+Mandate: Destructive Audit.
+
+Behavior: It does not try to "help"; it tries to break. It reviews the code from Phase 3 and 4 specifically looking for edge cases, missing error handlers, and "Magic Logic." It is the only persona with the power to "REJECT" a cycle and force a retry.
+
+6. The Architect (The Synchronization)
+Mandate: System Evolution.
+
+Behavior: It is the high-level manager. It performs "Infrastructure Archaeology," ensuring that the new code doesn't create technical debt. It updates the versioning, cleans up the documentation, and prepares the "State" for the next loop.
+
+The Complete DSSO Workflow Picture
+Initialization: The PowerShell script creates the "State" files (The Project’s DNA).
+
+The Context Injection: The script reads the state and injects it into the first Persona's prompt.
+
+The Work Cycle: The Persona performs its specialized task (e.g., writing a test and a function).
+
+The State Write-Back: The output is saved to the local directory (The Log).
+
+The Context Flush: The process terminates. The LLM’s temporary memory is wiped.
+
+The Hand-off: The script picks up the next Persona, feeds it the newly updated state/logs, and the cycle repeats.
+
+This creates a "Software Assembly Line" where the code is verified at every station, ensuring that the final "PowerVibed" application is professional-grade, documented, and fully tested, sir.
+
+DSSO stands for Deterministic State Space Orchestration
